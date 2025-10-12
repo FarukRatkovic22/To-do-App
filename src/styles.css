@@ -1,1 +1,24 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --bg-start: #a28bfd;  /* ljubicasta boja */
+  --bg-end: #fed0f4;    /* svijetla roza */
+  --text-900: #1d1d1f;  /* crna za text */
+}
+
+*,*::before,*::after{       /* osigurava da svaki element koji bude dodan na stranicu ima isti padding */
+  box-sizing: border-box;
+}
+
+html, body{
+  height: 100%;
+}
+
+body{
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system,  'Segoe UI', Roboto, Arial, sans-serif;
+  color: var(--text-900);
+  background: linear-gradient(135deg, var(--bg-start),var(--bg-end)); /* linearni prelaz boja ukoso pod uglom od 135 stepeni*/
+}
+
+.page{
+  min-height: 100dvh;
+}

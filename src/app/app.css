@@ -1,0 +1,90 @@
+.page{
+    min-height: 100dvh;
+    display: grid;
+    place-items: center;
+    padding: 25px;
+
+}
+.card{
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    width: 100%;
+    max-width: 960px;
+    background-color: rgba(255,255,255,0.7);
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 12px 32px rgba(122,88,255,0.18);
+    overflow: hidden; /* sluzi da sprijeci da ista bude van kartice*/ 
+}
+.sidebar {
+  background: rgba(255, 255, 255, 0.3); /* svjetliji dio unutar kartice */
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 24px;                   /* razmak između elemenata */
+  border-right: 1px solid rgba(0, 0, 0, 0.05); /* tanka linija između panela */
+}
+
+/* (4) Naslov unutar sidebara */
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #7a57ff;              /* ljubičasti ton iz teme */
+  letter-spacing: 1px;
+  text-align: center;
+}
+.content {
+  padding: 32px;
+}
+
+.content-paragraph {
+  color: #444;
+  opacity: 0.7;
+  text-align: center;
+}
+.menu{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.menu-item{
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    color: inherit;
+    transition: background 160ms ease, transform 12ms ease;
+}
+
+.menu-item:hover, .menu-item:focus-visible{
+    background: rgba(122,88,255,0.08);
+}
+
+.menu-item.is-active{
+    background: rgba(122,88,255,0.15);
+    box-shadow: inset 0 0 0 1px rgba(122,88,255,0.25);
+}
+
+.ico {
+  width: 26px;
+  height: 26px;
+  display: grid;
+  place-items: center;           /* centrira simbole  */
+  border-radius: 50%;            
+  border: 2px solid rgba(0, 0, 0, 0.18);
+  color: #7a55ff;                /* ljubicasti simboli */
+  background: rgba(255, 255, 255, 0.6);
+  font-size: 14px;               
+  line-height: 1;                
+}
+/* jednostavno rjesenje bez importovanja ikona */
+.ico-all::before       { content: "✓"; }       
+.ico-progress::before  { content: "↻"; }       
+.ico-done::before      { content: "✔"; }       
+.ico-pending {
+  border-radius: 8px;                            
+}
+.ico-pending::before   { content: "▢"; }     
