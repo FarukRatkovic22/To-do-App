@@ -88,3 +88,43 @@
   border-radius: 8px;                            
 }
 .ico-pending::before   { content: "▢"; }     
+.task-input{
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+.task-input input{
+  flex:1;
+  padding: 12px 16px;
+  border:none;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: rgba(255,255,255,0.8);
+  outline: none;
+  box-shadow: 0 0 0 1px rgba(0,0,0,0.1);
+
+}
+
+.task-input input:focus {
+  box-shadow: 0 0 0 2px #7a57ff;  /* oboji ivice kada je input field aktivan*/
+}
+
+.add-button{
+  
+background: linear-gradient(135deg, #a67cff, #7a57ff);
+    color: white;
+    width: 13%;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+}
+
+.add-button:hover {
+  transform: translateY(-2px) ;
+  box-shadow: 0 4px 10px rgba(122,87,255,0.3);
+}
